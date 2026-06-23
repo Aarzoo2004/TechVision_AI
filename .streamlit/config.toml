@@ -1,0 +1,25 @@
+[server]
+fileWatcherType = "none"
+
+[theme]
+# Primary color - Premium Blue
+primaryColor = "#1E40AF"
+
+# Background color - Off-white
+backgroundColor = "#FAFBFC"
+
+# Secondary background color
+secondaryBackgroundColor = "#F3F4F6"
+
+# Text color
+textColor = "#1F2937"
+
+# Font family
+font = "sans serif"
+
+[client]
+# Show toolbar
+showErrorDetails = true
+
+[logger]
+level = "info"
